@@ -1,105 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<link rel="stylesheet" href="css/miEstilo.css">
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/Componentes.js" type="text/javascript"></script>
-	<link rel="icon" href="img/LogoSFGC.png" type="image/png" sizes="50x50">
-	<title>Inicio</title>
+	<title>Portafolio | Desarrollador de Software</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
-<body class="container-fluid">
-	<!-- Menu desplegable -->
-	<header>
-		<nav>
-			<div id="menuComponent">
-				<script>menu();</script>
+<body>
+	<!-- Menú -->
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+		<div class="container">
+			<a class="navbar-brand" href="#">SebasDev</a>
+			<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="menu">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+					<li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mi</a></li>
+					<li class="nav-item"><a class="nav-link" href="#tecnologias">Tecnologías</a></li>
+					<li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+					<li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+				</ul>
 			</div>
-		</nav>
-	</header>
-	
-	<!-- Parte principal (Main) del documento -->
-	<main>
-		<br>
-		<div class="row">
-			<div class="col-md-2"></div>
-			<div class="col-md-8">
-				<section class="jumbotron">
-					<h1 class="text-center center-block">Bienvenid@</h1><br>
-					<p>Soy un estudiante de desarrollo de software de 20 años de la ciudad de Bogotá, Colombia.</p>
-					<p>Con conocimientos en lenguajes como Java, C#, Javascript y Python. Ademas de programación web</p>
-					<p>En esta pagína podras encontrar informacion acerca de mi y
-					los proyectos que he hecho o estoy realizando.
-					Recuerda que soy un programador Junior, espero te guste mi contenido.</p>
-					<br>
-					<pre class="text-center center-block">"Si lo puedes imaginar, lo puedes programar"<br>Alejandro Taboada (Programacion ATS)</pre>
-				</section>
-			<div class="col-md-2"></div>
 		</div>
-	</main>
+	</nav>
 
-	<!--Parallax de imagenes-->
-	<main>
-		<div class="row">
-			<div class="col-md-3"></div>
-			<div class="col-md-6">
-				<div id="parallax" class="carousel slide" data-ride="carousel">
-					<ul class="carousel-indicators">
-						<li data-target="#parallax" data-slide-to="0" class="active"></li>
-						<li data-target="#parallax" data-slide-to="1"></li>
-						<li data-target="#parallax" data-slide-to="2"></li>
-						<li data-target="#parallax" data-slide-to="3"></li>
-					</ul>
-					<div class="carousel-inner">
-						<div class="carousel-item active">
-							<img src="img/Slider/paginaJuegos1.PNG" alt="Pagina Video juegos" width="600" height="300">
-							<div class="carousel-caption">
-								<p>Pagina Video juegos</p>
-							</div>
-						</div>
-						<div class="carousel-item">
-							<img src="img/Slider/paginaJuegos2.PNG" alt="Pagina Video juegos" width="600" height="300">
-							<div class="carousel-caption">
-								<p>Pagina Video juegos</p>
-							</div>
-						</div>
-						<div class="carousel-item">
-							<img src="img/Slider/sistemaGestionDeRestaurantes1.PNG" alt="Sistema de Gestion de Restaurantes" width="600" height="300">
-							<div class="carousel-caption">
-								<p>Sistema de Gestion de Restaurantes</p>
-							</div>
-						</div>
-						<div class="carousel-item">
-							<img src="img/Slider/sistemaGestionDeRestaurantes2.PNG" alt="Sistema de Gestion de Restaurantes" width="600" height="300">
-							<div class="carousel-caption">
-								<p>Sistema de Gestion de Restaurantes</p>
-							</div>
-						</div>
-					</div>
-					<a class="carousel-control-prev" href="#parallax" data-slide="prev">
-						<span class="carousel-control-prev-icon"></span>
-					</a>
-					<a class="carousel-control-next" href="#parallax" data-slide="next">
-						<span class="carousel-control-next-icon"></span>
-					</a>
+	<section id="inicio" class="hero d-flex align-items-center">
+		<div class="container text-center">
+			<h1 class="display-4">Hola, soy <span class="highlight">Sebastián</span></h1>
+			<p class="lead">Desarrollador de Software | Web | Android | DBA</p>
+			<a href="#proyectos" class="btn btn-primary btn-lg mt-3">Ver proyectos</a>
+		</div>
+	</section>
+
+	<!-- Acerca de mi -->
+	<section id="sobre-mi" class="container py-5">
+		<h2 class="text-center mb-4">Sobre mí</h2>
+		<p class="text-center">
+			Soy desarrollador de software con más de 4 años de experiencia creando soluciones tecnológicas 
+			para entornos web, aplicaciones de escritorio y análisis de datos. Me especializo en el desarrollo 
+			de portales web modernos, API REST, microservicios y en la administración de bases de datos y servidores web.
+		</p>
+		<p class="text-center">
+			He trabajado con tecnologías como PHP (nativo y Laravel), Java, WordPress y JavaScript, desarrollando sistemas 
+			que optimizan procesos y mejoran la experiencia digital de los usuarios. También cuento con experiencia en la 
+			creación de extensiones para Chrome, desarrollo de aplicaciones de escritorio con Java, Python y C#, y en el 
+			análisis de datos mediante Power BI para generar información estratégica.<br>
+		</p>
+		<p class="text-center">
+			Me apasiona construir soluciones eficientes, escalables y bien estructuradas que transformen ideas en productos 
+			digitales funcionales.
+		</p>
+	</section>
+
+	<!-- Tecnologías -->
+	<section id="tecnologias" class="bg-light py-5">
+		<div class="container">
+			<h2 class="text-center mb-5">Tecnologías</h2>
+			<div class="row text-center">
+				<div class="col-6 col-md-3">
+					<i class="fab fa-html5 tech-icon"></i>
+					<p>HTML5</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fab fa-css3-alt tech-icon"></i>
+					<p>CSS3</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fab fa-js tech-icon"></i>
+					<p>JavaScript</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fab fa-php tech-icon"></i>
+					<p>PHP / Laravel</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fab fa-java tech-icon"></i>
+					<p>Java</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fas fa-database tech-icon"></i>
+					<p>MySQL / SQL Server / Oracle</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fab fa-android tech-icon"></i>
+					<p>Android Studio (Java)</p>
+				</div>
+
+				<div class="col-6 col-md-3">
+					<i class="fas fa-chart-bar tech-icon"></i>
+					<p>Power BI</p>
 				</div>
 			</div>
-			<div class="col-md-3"></div>
 		</div>
-	</main>
+	</section>
 
+	<!-- Proyectos -->
+	<section id="proyectos" class="container py-5">
+		<h2 class="text-center mb-5">Proyectos</h2>
+		<div class="row">
+			<div class="col-md-4">
+				<div class="card project-card">
+					<img src="assets/img/Proyecto_pagina_juegos.png" class="card-img-top">
+					<div class="card-body">
+						<h5 class="card-title">Pagina Web de Video Juegos</h5>
+						<p>Pagina desarrollada en html, css y js.</p>
+						<a href="#" class="btn btn-dark">Ver proyecto</a>
+					</div>
+				</div>
+			</div>
 
-	<!-- Pie de pagina -->
-	<footer>
-		<div id="pieDePaginaComponent"></div>
-		<script>pieDePagina();</script>
+			<div class="col-md-4">
+				<div class="card project-card">
+					<img src="assets/img/Proyecto_sistema_supermercado.png" class="card-img-top">
+					<div class="card-body">
+						<h5 class="card-title">Simulacion de Supermercado</h5>
+						<p>Aplicación de escritorio en Java</p>
+						<a href="#" class="btn btn-dark">Ver proyecto</a>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-md-4">
+				<div class="card project-card">
+					<img src="assets/img/Proyecto_sistema_restaurante_1.png" class="card-img-top">
+					<div class="card-body">
+						<h5 class="card-title">Sistema de gestión de restaurante</h5>
+						<p>Aplicación de escritorio en C# y administracion de base de datos con SQLServer.</p>
+						<a href="#" class="btn btn-dark">Ver proyecto</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contacto -->
+	<section id="contacto" class="bg-dark text-white py-5">
+		<div class="container text-center">
+			<h2>Contacto</h2>
+			<p>Puedes contactarme para desarrollar tu proyecto</p>
+			<div class="social-icons">
+				<a href="https://github.com/sebastian-garzon1"><i class="fab fa-github"></i></a>
+				<a href="https://www.linkedin.com/in/sebastian-felipe-garzon-cardenas-7618481bb/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B%2B3JvHrUBQLW91P%2BygpAC6g%3D%3D"><i class="fab fa-linkedin"></i></a>
+				<a href="https://www.instagram.com/sebas_racrag/"><i class="fab fa-instagram"></i></a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer class="text-center py-3">
+	<p>© 2026 Sebastián | Desarrollador de Software</p>
 	</footer>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="js/script.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,43 @@
+body{
+font-family: 'Segoe UI', sans-serif;
+}
+
+.hero{
+height:100vh;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.highlight{
+color:#00d9ff;
+}
+
+.tech-icon{
+font-size:50px;
+margin-bottom:10px;
+color:#007bff;
+}
+
+.project-card{
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+}
+
+.social-icons i{
+font-size:30px;
+margin:10px;
+color:white;
+transition:0.3s;
+}
+
+.social-icons i:hover{
+color:#00d9ff;
+}
+
+.project-card img{
+    height: 220px;
+    object-fit: cover;
+}
